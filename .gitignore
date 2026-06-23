@@ -1,0 +1,22 @@
+# Terraform state - contiene datos sensibles, nunca se sube
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Carpeta de plugins descargados
+.terraform/
+
+# Variables con datos sensibles si las pones en un .tfvars
+*.tfvars
+*.tfvars.json
+
+# Archivos generados por el lambda.tf
+lambda_function.py
+lambda_function.zip
+
+# Logs
+*.log
+
+# Archivos del sistema
+.DS_Store
+*.swp
